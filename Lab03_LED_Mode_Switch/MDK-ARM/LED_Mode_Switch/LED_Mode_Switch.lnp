@@ -1,0 +1,23 @@
+--cpu Cortex-M4.fp
+"led_mode_switch\startup_stm32f407xx.o"
+"led_mode_switch\main.o"
+"led_mode_switch\stm32f4xx_it.o"
+"led_mode_switch\stm32f4xx_hal_msp.o"
+"led_mode_switch\stm32f4xx_hal_rcc.o"
+"led_mode_switch\stm32f4xx_hal_rcc_ex.o"
+"led_mode_switch\stm32f4xx_hal_flash.o"
+"led_mode_switch\stm32f4xx_hal_flash_ex.o"
+"led_mode_switch\stm32f4xx_hal_flash_ramfunc.o"
+"led_mode_switch\stm32f4xx_hal_gpio.o"
+"led_mode_switch\stm32f4xx_hal_dma_ex.o"
+"led_mode_switch\stm32f4xx_hal_dma.o"
+"led_mode_switch\stm32f4xx_hal_pwr.o"
+"led_mode_switch\stm32f4xx_hal_pwr_ex.o"
+"led_mode_switch\stm32f4xx_hal_cortex.o"
+"led_mode_switch\stm32f4xx_hal.o"
+"led_mode_switch\stm32f4xx_hal_exti.o"
+"led_mode_switch\system_stm32f4xx.o"
+--strict --scatter "LED_Mode_Switch\LED_Mode_Switch.sct"
+--summary_stderr --info summarysizes --map --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "LED_Mode_Switch.map" -o LED_Mode_Switch\LED_Mode_Switch.axf
